@@ -8,6 +8,7 @@
 1. Checkout [test-site project|https://github.com/jdi-testing/test-site] from GitHub
 2. Move to *angular-site* folder and execute following commands:
    > $ npm install
+
    > ng serve --open
   
 The above should result in opening the angular page in a separate browser window.
