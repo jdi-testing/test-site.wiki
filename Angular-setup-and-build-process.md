@@ -5,18 +5,20 @@ _...Creation of this page is in progress..._
 2. Perform actions described in [prerequisites](https://angular.io/guide/setup-local#prerequisites)
 3. Perform [Step 1: Install the Angular CLI](https://angular.io/guide/setup-local#step-1-install-the-angular-cli) of manual
 
-_Please note that you might require administrator rights to perform the installation of Angular CLI. You might need _
+*Please note that you might require administrator rights to perform the installation of Angular CLI. You might need*
 
 ## 2. Start the page locally
 1. Checkout test-site project from https://github.com/jdi-testing/test-site
 2. Move to **angular-site** folder and execute following commands:
    > $ npm install  
-   > ng serve --open    
+   > $ ng serve --open    
+
    The above should result in opening the angular page in a separate browser window.
 
 ## 3. Build the distribution
-1. Run
-   >ng build --prod  
+1. Run:
+   >ng build --prod
+
    Should place the built page into **dist** folder
 2. to be continued...
 ***
