@@ -8,7 +8,7 @@ _...Creation of this page is in progress..._
 _Please note that you might require administrator rights to perform the installation of Angular CLI. You might need _
 
 ## 2. Start the page locally
-1. Checkout [test-site project|https://github.com/jdi-testing/test-site] from GitHub
+1. Checkout test-site project from https://github.com/jdi-testing/test-site
 2. Move to **angular-site** folder and execute following commands:
    > $ npm install  
    > ng serve --open    
