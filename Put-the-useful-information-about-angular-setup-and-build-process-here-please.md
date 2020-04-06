@@ -1,0 +1,1 @@
+Please visit [Angular setup and build process](https://github.com/jdi-testing/test-site/wiki/Angular-setup-and-build-process) wiki page.
