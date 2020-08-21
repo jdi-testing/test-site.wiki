@@ -13,6 +13,7 @@ or on Windows
    > $ python --version
   
    Python 3.8.2
+
 2. Install Python if needed by following instructions on [Python.org](https://www.python.org/downloads/)
 
 ## 3. Prepare the working environment
