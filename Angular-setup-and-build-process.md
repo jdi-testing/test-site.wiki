@@ -8,6 +8,7 @@
 ## 2. Make sure you have Python3 installed
 1. Run following command in your command line  
    > $ python3 --version  
+   Python 3.8.2
 
 or on Windows
    > $ python --version  
