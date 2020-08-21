@@ -9,7 +9,7 @@
 1. Run following command in your command line  
    > $ python3 --version  
 
-or on Windows
+   or on Windows
    > $ python --version
   
    Python 3.8.2
